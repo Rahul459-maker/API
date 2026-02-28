@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+h2 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.loader-container {
+    text-align: center;
+    margin-top: 50px;
+    color: white;
+}
+
+.custom-loader {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: conic-gradient(#00f2fe, #4facfe, #00f2fe);
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+thead {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: white;
+}
+
+tbody tr {
+    transition: all 0.3s ease;
+}
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; 
+}
+
+tbody tr:hover {
+    background-color: #f1f9ff;
+    transform: scale(1.01);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    cursor:pointer;
+}
+
+td, th {
+    text-align: center;
+    border-bottom: 1px,solid #eee;
+    vertical-align: middle;
+}
+
+.alert {
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#userTable {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
